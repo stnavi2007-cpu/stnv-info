@@ -79,28 +79,28 @@
       <h1>入場申込</h1>
       <p>受付開始は<br><strong>12月19日（土）20:00</strong> です。</p>
       <div class="count" id="countdown">--:--:--</div>
-      <p class="note">開始時刻になると、この画面からそのまま申し込めます。<br>申込は代表の方おひとりで、同行者は6名まで一緒に入れます。</p>
+      <p class="note">開始時刻になると、<br>この画面からそのまま申し込めます。<br>申込は代表の方おひとりで、<br>同行者の方は6名まで、<br>一緒にご入場いただけます。</p>
     </section>
 
     <!-- 申込フォーム -->
     <section id="view-form" class="panel hidden">
       <h1 id="form-title">入場申込</h1>
-      <p id="form-intro">代表の方のお名前と、同行者の人数を入れてください。<br>ご家族・ご友人を問わず、一緒に入場できます。</p>
+      <p id="form-intro">代表の方のお名前と、<br>同行者の人数を入れてください。<br>ご家族・ご友人を問わず、<br>一緒にご入場いただけます。</p>
       <label for="name">申込者のお名前（フルネーム）</label>
       <input type="text" id="name" autocomplete="name" placeholder="例）山田 花子">
       <label>入場の区分</label>
-      <button type="button" class="catbtn" id="cat-g"><div class="t">一般</div><div class="d">出演者のご家族・ご友人など、A対象以外の方はこちら</div></button>
-      <button type="button" class="catbtn" id="cat-a"><div class="t">A対象（優先入場 12:30〜12:35）</div><div class="d">チャイルド部門の出演者／たけ・なな・ふうた先生のキッズクラスの保護者</div></button>
+      <button type="button" class="catbtn" id="cat-g"><div class="t">一般</div><div class="d">出演者のご家族・ご友人など、<br>A対象以外の方はこちら</div></button>
+      <button type="button" class="catbtn" id="cat-a"><div class="t">A対象（優先入場 12:30〜12:35）</div><div class="d">チャイルド部門の出演者／<br>たけ・なな・ふうた先生の<br>キッズクラスの保護者</div></button>
       <div id="performer-block" class="hidden">
         <label for="performer">出演者（お子さま）のお名前</label>
         <input type="text" id="performer" placeholder="例）山田 花子">
-        <p class="note" style="margin-top:8px;">A対象の確認のため、出演者の申込名簿と照合します。</p>
+        <p class="note" style="margin-top:8px;">A対象の確認のため、<br>出演者の申込名簿と照合します。</p>
       </div>
       <label>同行者の人数（ご本人は含みません）</label>
       <div class="pills" id="pills"></div>
       <button class="cta" id="submit">申し込む</button>
       <div class="err" id="form-err"></div>
-      <p class="note">入場グループ（A〜E）と時間は、申込の締切（12月24日）後に総数を見て割り当て、12月25日にこの画面へ表示します。申込の訂正・キャンセルは、申込完了後の画面からできます（訂正は12月24日まで）。</p>
+      <p class="note">入場グループ（A〜E）と時間は、<br>申込の締切（12月24日）後に総数を見て<br>割り当て、12月25日に表示します。<br>訂正・キャンセルは申込完了後の<br>画面からできます（訂正は12月24日まで）。</p>
       <button type="button" class="subbtn hidden" id="form-back">訂正をやめて戻る</button>
     </section>
 
@@ -108,7 +108,7 @@
     <section id="view-closed" class="panel hidden">
       <h1>入場申込</h1>
       <p>申込の受付は終了しました。</p>
-      <p class="note">申し込んでいない方は、当日 12:55〜13:00 に入場できます。</p>
+      <p class="note">申し込んでいない方は、<br>当日12:55以降に入場できます。</p>
     </section>
 
     <!-- パス：割り当て前 -->
@@ -119,8 +119,8 @@
       <div class="pass-name" id="done-name"></div>
       <div class="detail" id="done-detail"></div>
       <div class="panel" style="margin-top:20px;">
-        <p>入場グループと時間は、申込の締切後に決まります。<br>決まったら、この画面に自動で表示されます。</p>
-        <p class="note">この画面をブックマーク（お気に入り）しておいてください。当日は、グループが表示されたこの画面を入口で見せてください。</p>
+        <p>入場グループと時間は、<br>申込の締切後に決まります。<br>決まったら、この画面に<br>自動で表示されます。</p>
+        <p class="note">この画面をブックマーク<br>（お気に入り）しておいてください。<br>当日は、グループが表示された<br>この画面を入口で見せてください。</p>
         <button class="cta" id="copy-url">この画面のURLをコピー</button>
         <div class="err" id="copy-msg" style="color:#c8f7c5;"></div>
       </div>
@@ -166,7 +166,7 @@
       <div class="pass-name" id="cancelled-name"></div>
       <div class="panel" style="margin-top:20px;">
         <p>この申込はキャンセルされています。</p>
-        <p class="note">申込の受付期間中（12月24日まで）であれば、新しく申し込み直せます。</p>
+        <p class="note">申込の受付期間中<br>（12月24日まで）であれば、<br>新しく申し込み直せます。</p>
         <button class="cta" id="reapply">新しく申し込む</button>
       </div>
     </section>
